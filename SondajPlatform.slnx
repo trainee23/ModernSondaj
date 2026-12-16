@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Sondaj.Console/Sondaj.Console.csproj" />
+  <Project Path="Sondaj.Core/Sondaj.Core.csproj" />
+</Solution>
