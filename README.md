@@ -1,14 +1,8 @@
-cd /d D:\ModernSondaj
-(
-echo bin/
-echo obj/
-echo .vs/
-echo *.user
-echo *.suo
-) > .gitignore
-(
-echo # ModernSondaj
-echo.
-echo .NET 10 ile gelistirilmis konsol tabanli sondaj ve alan hesaplama uygulamasi.
-) > README.md
-dir /a
+# ModernSondaj
+
+.NET 10 ile geliştirilmiş konsol tabanlı sondaj ve alan hesaplama uygulaması.
+
+## Proje Yapısı
+- `Sondaj.Core`: Temel hesaplama ve model yapıları
+- `Sondaj.Console`: Konsol uygulaması giriş noktası
+- `SondajPlatform.slnx`: Çözüm dosyası
